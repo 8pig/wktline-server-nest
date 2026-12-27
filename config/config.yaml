@@ -1,0 +1,21 @@
+server:
+  address: ":9002"
+  clientMaxBodySize: "200MB"
+
+database:
+  host: "127.0.0.1"
+  port: 3306
+  username: "root"
+  password: "root"
+  database: "wktline"
+
+jwtConfig:
+  cookieKey: "__wkt_tk__"
+  encryptionKey: "_wkt_#GHO*BIN$Q)|(O_O)!"
+  jwtKey: "Token"
+  jwtIdentityKey: "wkt"
+  jwtExpire: 30 # days
+
+upload:
+  baseUrl: "/wkt-api" # browser-facing prefix; served statically at /upload
+  dir: "./upload" # files in <dir>/files, temp in <dir>/tmp

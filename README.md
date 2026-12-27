@@ -12,7 +12,7 @@ Wktline 项目管理平台后端。由 GoFrame v2 版本（`umlink/wktline-serve
 | 模块 | 目录 | 对外接口 |
 |---|---|---|
 | 登录/鉴权 | `src/modules/auth` | `POST /login`（JWT + `__wkt_tk__` Cookie）、`POST /auth`（占位，返回 10002） |
-| 用户 | `src/modules/user` | `GET /user/getUseInfo`（原拼写保留）、`GET /user/getUserInfoById?id=`、`GET/POST /user/getUserList`、`POST /user/createUser`、`POST /user/updateUserInfo`（成功文案"更新成功"）、`POST /user/delUserById`（固定返回"测试阶段不可删除"） |
+| 用户 | `src/modules/user` | `GET /user/getUseInfo`（原拼写保留）、`GET /user/getUserInfoById?id=`、`GET/POST /user/getUserList`、`POST /user/createUser`、`POST /user/updateUserInfo`（成功文案“更新成功”）、`POST /user/delUserById`（固定返回“测试阶段不可删除”） |
 | 文件上传 | `src/modules/upload` | `POST /common/upload`（multipart 字段 `file`，上限 200MB） |
 | 站内消息 | `src/modules/message` | `GET /message/getMsgList`、`POST /message/getMsgDetail`、`POST /message/readMsg`、`POST /message/getMsgUnreadCount`、`POST /message/addMsg`（58 未实现） |
 | 工时面板 | `src/modules/work-panel` | `POST /work-panel/{addUser,delUser,getLaborHourLogs,getLaborHourByUserId,getUserList}` |
@@ -48,8 +48,7 @@ BUGFIX.md / DEVIATIONS.md 修复项与差异说明
 #    CREATE DATABASE wktline DEFAULT CHARACTER SET utf8mb4;
 #    示例导出文件：wktline-table-data-structure.sql（20 张表）
 
-# 2. 配置：复制示例并填入自己的库
-cp config/config.example.yaml config/config.yaml
+# 2. 配置 config/config.yaml（真实账号密码/密钥请勿提交到仓库）
 
 # 3. 安装、构建、启动
 npm install
